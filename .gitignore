@@ -1,0 +1,13 @@
+node_modules
+*.lock
+
+# Environment
+*.env
+*.env.local
+*.env.development
+*.env.production
+
+# Directories
+web/build/*
+web/build/**/*
+web/**/public/*
